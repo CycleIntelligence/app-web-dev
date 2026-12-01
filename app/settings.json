@@ -1,0 +1,6 @@
+{
+  "serviceInfoUrl": "https://demo.datasafe.dev/reg/service/info",
+  "practitionerInvites": [
+    { "label": "Dr. Bouchard (test)", "capabilityUrl": "https://rbu0aecii3359wsbwdk3z3vq@demo.datasafe.dev/drbouchard-test/" }
+  ]
+}
